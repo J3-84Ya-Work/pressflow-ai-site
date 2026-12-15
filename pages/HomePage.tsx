@@ -35,15 +35,7 @@ const HomePage: React.FC = () => {
               <div className="relative w-full max-w-md mx-auto">
                 <div className="relative animate-float">
                   <div className="relative">
-                    <img
-                      src="/robot1.jpeg"
-                      alt="PrintBot - Your AI Assistant"
-                      className="w-full h-auto"
-                      style={{
-                        mixBlendMode: 'darken',
-                        filter: 'brightness(1.1) contrast(1.1) drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6))'
-                      }}
-                    />
+                    <div aria-hidden className="mx-auto flex aspect-square w-3/4 items-center justify-center rounded-[2.5rem] border border-cyan-400/30 bg-gradient-to-br from-slate-800 to-slate-900 text-[9rem] leading-none shadow-2xl">🤖</div>
                   </div>
                   {/* Glow effect around the robot */}
                   <div className="absolute inset-0 bg-gradient-to-br from-yellow-400/30 via-orange-500/20 to-cyan-400/30 blur-3xl -z-10"></div>
