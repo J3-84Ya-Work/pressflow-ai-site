@@ -1,0 +1,120 @@
+
+import { App, Expert, User } from './types';
+
+export const APPS_DATA: App[] = [
+  {
+    id: 'app-1',
+    title: 'GateEasy',
+    description: 'Streamlined gatefold and complex folding job setup. Reduces errors and setup time.',
+    keywords: ['folding', 'gatefold', 'finishing', 'automation'],
+    price: '$1200/year',
+    iconUrl: 'https://picsum.photos/seed/gateeasy/100/100',
+    features: ['AI-powered imposition', '3D folding preview', 'Error detection', 'JDF/JMF integration'],
+    screenshots: ['https://picsum.photos/seed/gateeasy-ss1/600/400', 'https://picsum.photos/seed/gateeasy-ss2/600/400'],
+  },
+  {
+    id: 'app-2',
+    title: 'StockTrack',
+    description: 'Intelligent inventory management for paper and substrate stock. Prevents shortages.',
+    keywords: ['inventory', 'stock', 'paper', 'management'],
+    price: '$950/year',
+    iconUrl: 'https://picsum.photos/seed/stocktrack/100/100',
+    features: ['Real-time tracking', 'Low-stock alerts', 'Supplier integration', 'Usage forecasting'],
+    screenshots: ['https://picsum.photos/seed/stocktrack-ss1/600/400', 'https://picsum.photos/seed/stocktrack-ss2/600/400'],
+  },
+  {
+    id: 'app-3',
+    title: 'OrderDash',
+    description: 'A customer-facing dashboard for order tracking and proof approval.',
+    keywords: ['order tracking', 'customer portal', 'proof', 'approval'],
+    price: '$2500/year',
+    iconUrl: 'https://picsum.photos/seed/orderdash/100/100',
+    features: ['Live order status', 'Online proofing tool', 'Automated notifications', 'Mobile-friendly'],
+    screenshots: ['https://picsum.photos/seed/orderdash-ss1/600/400', 'https://picsum.photos/seed/orderdash-ss2/600/400'],
+  },
+  {
+    id: 'app-4',
+    title: 'PackProofer',
+    description: '3D packaging proofing and visualization tool for clients. Reduces prototype costs.',
+    keywords: ['packaging', '3D proofing', 'dieline', 'visualization'],
+    price: '$3000/year',
+    iconUrl: 'https://picsum.photos/seed/packproofer/100/100',
+    features: ['Import dielines (ARD, DXF)', 'Apply artwork to 3D models', 'Shareable 3D links', 'Annotation tools'],
+    screenshots: ['https://picsum.photos/seed/packproofer-ss1/600/400', 'https://picsum.photos/seed/packproofer-ss2/600/400'],
+  },
+  {
+    id: 'app-5',
+    title: 'InkOptimize',
+    description: 'AI-driven ink consumption analysis and optimization to reduce waste and costs.',
+    keywords: ['ink', 'cost saving', 'optimization', 'sustainability'],
+    price: '$1800/year',
+    iconUrl: 'https://picsum.photos/seed/inkoptimize/100/100',
+    features: ['Job-level ink prediction', 'GCR/UCR optimization', 'Color density analysis', 'Reporting dashboard'],
+    screenshots: ['https://picsum.photos/seed/inkoptimize-ss1/600/400', 'https://picsum.photos/seed/inkoptimize-ss2/600/400'],
+  },
+  {
+    id: 'app-6',
+    title: 'QuoteFlow',
+    description: 'Automated quoting system for complex print jobs, from web-to-print portals.',
+    keywords: ['quoting', 'estimating', 'web-to-print', 'automation'],
+    price: '$4500/year',
+    iconUrl: 'https://picsum.photos/seed/quoteflow/100/100',
+    features: ['Rule-based pricing engine', 'Paper stock integration', 'Finishing cost calculation', 'CRM integration'],
+    screenshots: ['https://picsum.photos/seed/quoteflow-ss1/600/400', 'https://picsum.photos/seed/quoteflow-ss2/600/400'],
+  },
+  {
+    id: 'app-7',
+    title: 'PlateRite',
+    description: 'Automated plate layout and ganging for offset and flexo printing.',
+    keywords: ['platemaking', 'imposition', 'ganging', 'offset', 'flexo'],
+    price: '$2200/year',
+    iconUrl: 'https://picsum.photos/seed/platerite/100/100',
+    features: ['AI ganging algorithm', 'Minimizes plate waste', 'Supports various press sizes', 'Step-and-repeat'],
+    screenshots: ['https://picsum.photos/seed/platerite-ss1/600/400', 'https://picsum.photos/seed/platerite-ss2/600/400'],
+  },
+  {
+    id: 'app-8',
+    title: 'ComplianceCert',
+    description: 'Manage and track packaging compliance certifications for food and pharma.',
+    keywords: ['compliance', 'packaging', 'certification', 'pharma', 'food'],
+    price: '$3500/year',
+    iconUrl: 'https://picsum.photos/seed/compliancecert/100/100',
+    features: ['Certificate database', 'Expiry notifications', 'Audit trail', 'Supplier document requests'],
+    screenshots: ['https://picsum.photos/seed/compliancecert-ss1/600/400', 'https://picsum.photos/seed/compliancecert-ss2/600/400'],
+  }
+];
+
+export const MOCK_EXPERTS: Expert[] = [
+  {
+    id: 'exp-1',
+    name: 'Dr. Helena Shaw',
+    specialty: 'Sustainable Packaging Materials',
+    experience: 15,
+    photoUrl: 'https://picsum.photos/seed/helena/100/100',
+    contactInfo: 'contact@demo.example',
+  },
+  {
+    id: 'exp-2',
+    name: 'Marcus Thorne',
+    specialty: 'Offset & Digital Press Optimization',
+    experience: 22,
+    photoUrl: 'https://picsum.photos/seed/marcus/100/100',
+    contactInfo: 'contact@demo.example',
+  },
+  {
+    id: 'exp-3',
+    name: 'Anya Petrova',
+    specialty: 'Workflow Automation & MIS Integration',
+    experience: 12,
+    photoUrl: 'https://picsum.photos/seed/anya/100/100',
+    contactInfo: 'contact@demo.example',
+  },
+];
+
+export const MOCK_USERS: User[] = [
+    { id: 'user-1', name: 'Precision Print Co.', email: 'contact@demo.example', plan: 'Enterprise', status: 'Active' },
+    { id: 'user-2', name: 'Boxed Up Inc.', email: 'contact@demo.example', plan: 'Pro', status: 'Past Due' },
+    { id: 'user-3', name: 'Quick Labels LLC', email: 'contact@demo.example', plan: 'Pro', status: 'Active' },
+    { id: 'user-4', name: 'Flexo Masters', email: 'contact@demo.example', plan: 'Enterprise', status: 'Canceled' },
+    { id: 'user-5', name: 'Indy Publishing', email: 'contact@demo.example', plan: 'Basic', status: 'Active' },
+];
