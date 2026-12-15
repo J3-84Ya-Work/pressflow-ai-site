@@ -91,7 +91,7 @@ const Chatbot: React.FC = () => {
             </svg>
             PrintBot AI Assistant
           </h2>
-          <p className="text-sm text-slate-400 text-center mt-1">Powered by Gemini AI</p>
+          <p className="text-sm text-slate-400 text-center mt-1">Demo build · keyword matching</p>
         </div>
         <div className="flex-grow p-6 overflow-y-auto space-y-8 bg-slate-900/30">
           {messages.map(msg => (
